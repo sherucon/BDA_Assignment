@@ -1,0 +1,44 @@
+== Missing or invalid counts after standardizing to null ==
++-----------+-------+-------------+-------------+-------+---+------------------------+---+-------+
+|Pregnancies|Glucose|BloodPressure|SkinThickness|Insulin|BMI|DiabetesPedigreeFunction|Age|Outcome|
++-----------+-------+-------------+-------------+-------+---+------------------------+---+-------+
+|          0|      5|           35|          226|    371| 11|                       0|  0|      0|
++-----------+-------+-------------+-------------+-------+---+------------------------+---+-------+
+
+root
+ |-- Pregnancies: double (nullable = true)
+ |-- Glucose: double (nullable = true)
+ |-- BloodPressure: double (nullable = true)
+ |-- SkinThickness: double (nullable = true)
+ |-- Insulin: double (nullable = true)
+ |-- BMI: double (nullable = true)
+ |-- DiabetesPedigreeFunction: double (nullable = true)
+ |-- Age: double (nullable = true)
+ |-- Outcome: double (nullable = true)
+
+== Class balance ==
++-------+-----+
+|Outcome|count|
++-------+-----+
+|    0.0|  499|
+|    1.0|  266|
++-------+-----+
+
+Train rows: 642  Test rows: 123
+
+== Performance comparison ==
+Model                   Accuracy  Precision   Recall       F1
+Logistic Regression       0.8211     0.8182   0.8211   0.8156
+Decision Tree             0.7073     0.6981   0.7073   0.7009
+Random Forest             0.7724     0.7665   0.7724   0.7674
+
+Best model (by F1): Logistic Regression {'accuracy': 0.8211382113821138, 'precision': 0.8181818181818182, 'recall': 0.8211382113821138, 'f1': 0.8156295830714436}
+
+== Predictions for new patients ==
++---------+-----------------------------------------+-----------------+
+|PatientID|probability                              |Predicted_Outcome|
++---------+-----------------------------------------+-----------------+
+|P001     |[0.28559579621235315,0.7144042037876468] |1.0              |
+|P002     |[0.9560829476692928,0.043917052330707196]|0.0              |
+|P003     |[0.22892144144263502,0.771078558557365]  |1.0              |
++---------+-----------------------------------------+-----------------+

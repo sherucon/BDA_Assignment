@@ -1,0 +1,468 @@
+== Schema and source sample (213 source transactions) ==
+root
+ |-- TransactionID: string (nullable = true)
+ |-- ProductName: string (nullable = true)
+ |-- Category: string (nullable = true)
+ |-- StoreLocation: string (nullable = true)
+ |-- QuantitySold: integer (nullable = true)
+ |-- UnitPrice: decimal(12,2) (nullable = true)
+ |-- TransactionDate: date (nullable = true)
+
++----------------------------------+--------------------------------+---------------------+-------------------------+------------+---------+---------------+
+|TransactionID                     |ProductName                     |Category             |StoreLocation            |QuantitySold|UnitPrice|TransactionDate|
++----------------------------------+--------------------------------+---------------------+-------------------------+------------+---------+---------------+
+|016ff85737c2072ab00a705cd8f87799-1|aca2eb7d00ea1a7b8ebd4e68314663af|furniture_decor      |sao paulo - SP           |1           |75.00    |2018-01-02     |
+|01988bf5b8acbc4d6ced86e4d47fcb1a-1|6987398dff454a3138231540e2a6ec61|computers_accessories|itauna - MG              |1           |133.90   |2018-01-02     |
+|035c0a7b70aeddb6865a1faa3ecd1cef-1|1191e61a83c807323c6c1cb5eac9ff3c|telephony            |sao paulo - SP           |1           |24.99    |2018-01-02     |
+|0378193927bcea58a229c432fa102ba9-1|331a9e69c95aad991177b0f1ef85a261|health_beauty        |jacarei - SP             |1           |98.00    |2018-01-02     |
+|039fc6a7aa5527e4cf6ed3c3eca00c15-1|e0cf79767c5b016251fe139915c59a26|health_beauty        |piracicaba - SP          |1           |29.90    |2018-01-02     |
+|047d4038afddd0dbca117fce7d5019d0-1|196616257eff8bc851dc4fc041cbbbe9|furniture_living_room|s jose do rio preto - SP |1           |109.97   |2018-01-02     |
+|0494b383f6155152ea987dde9647004b-1|f207b010add19c1090a2c248d30a0c30|electronics          |sao paulo - SP           |1           |38.80    |2018-01-02     |
+|062668b0f8fe98dbe6d23ab391e22c81-1|6cdd53843498f92890544667809f1595|health_beauty        |curitiba - PR            |1           |349.90   |2018-01-02     |
+|0767f7b9a6d2c7db242000b27ca8e063-1|7b4d5bca6951e2d3f89fa2bdfa6791aa|electronics          |sao paulo - SP           |1           |9.00     |2018-01-02     |
+|08451f484ac3dba5140399d0b7e0a829-1|df3a82b424a1bb351c314547f6644066|cool_stuff           |jacarei - SP             |1           |65.00    |2018-01-02     |
+|0846185a9dfd578106358936887eb8a5-1|7c6ae4d12d2754ca0826ad17792c554e|sports_leisure       |praia grande - SP        |1           |180.49   |2018-01-02     |
+|0973b2846805e4eaacbdff441e3dbc8e-1|62ad9a8972411e333e16347051a98e2a|electronics          |maringa - PR             |1           |28.90    |2018-01-02     |
+|09b457f1152126535a2e7d4a3b73ff6f-1|d5d7ab11292e030edb97398b69235779|perfumery            |valinhos - SP            |1           |6.30     |2018-01-02     |
+|0aac3f6d27bb6ca9544b436813cec8aa-1|3e4176d545618ed02f382a3057de32b4|luggage_accessories  |curitiba - PR            |1           |129.99   |2018-01-02     |
+|0d3528428e45b7c383b746222c715332-1|6cbbcefd974f08f72023c05064d96f27|sports_leisure       |santana de parnaiba - SP |1           |68.99    |2018-01-02     |
+|0e8dad04a1195ace383f6a2392ead013-1|8aa6223e400af9c97b07c75993142721|baby                 |tupa - SP                |1           |174.90   |2018-01-02     |
+|1086086dc8f1556f2238eb1d973e3ac7-1|a028a0cb37c1e9693e906ad948031da3|consoles_games       |osasco - SP              |1           |127.00   |2018-01-02     |
+|10a94cfc443be920ad332f21f5285d0a-1|20fcf54ae3433ede318a3587bfe559c4|stationery           |campo limpo paulista - SP|1           |79.00    |2018-01-02     |
+|14b3ab242ab978f908ac651dcae21b8f-1|50fd2b788dc166edd20512370dac54df|electronics          |sao paulo - SP           |1           |21.90    |2018-01-02     |
+|14ec71016ffcd03db4fac8ce56278da5-1|74ba0cd1f694e0751c7240443e5a038b|NULL                 |penapolis - SP           |1           |93.56    |2018-01-02     |
++----------------------------------+--------------------------------+---------------------+-------------------------+------------+---------+---------------+
+only showing top 20 rows
+
+== Missing or unparseable counts ==
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|TransactionID|ProductName|Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|            0|          0|      11|            0|           0|        0|              0|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+
+== Rejected transactions ==
++----------------------------------+--------------------------------+--------+------------------------+------------+---------+---------------+
+|TransactionID                     |ProductName                     |Category|StoreLocation           |QuantitySold|UnitPrice|TransactionDate|
++----------------------------------+--------------------------------+--------+------------------------+------------+---------+---------------+
+|14ec71016ffcd03db4fac8ce56278da5-1|74ba0cd1f694e0751c7240443e5a038b|NULL    |penapolis - SP          |1           |93.56    |2018-01-02     |
+|23e9d59ee7ad86ca85f8fc571420345e-1|5a848e4ab52fd5445cdc07aab1c40e48|NULL    |guarulhos - SP          |1           |122.99   |2018-01-02     |
+|31a5a68f9d077c999f8b5b3dc297989c-1|b44922681ddcd1565a9d62932f20dcfe|NULL    |limeira - SP            |1           |13.30    |2018-01-02     |
+|3f838331593040602cebc452fe2bdc8a-1|c230b471b7e21ff9060e68ee154afd70|NULL    |santana de parnaiba - SP|4           |69.99    |2018-01-02     |
+|505bd68247a13876bb61245104daf074-1|c230b471b7e21ff9060e68ee154afd70|NULL    |santana de parnaiba - SP|2           |69.99    |2018-01-02     |
+|52636dd3c039f62169b0eb724af63047-1|c230b471b7e21ff9060e68ee154afd70|NULL    |santana de parnaiba - SP|1           |69.99    |2018-01-02     |
+|6f841dde94727854eaff3f66432c80ea-1|c600d7f13104e8db2ca2b9fa78581409|NULL    |brusque - SC            |1           |168.90   |2018-01-02     |
+|7385b2941e1979e84fd27cc6706fa7d4-1|5a848e4ab52fd5445cdc07aab1c40e48|NULL    |guarulhos - SP          |1           |122.99   |2018-01-02     |
+|9ba0521c38be94b8c0028f57a8ec1625-1|c230b471b7e21ff9060e68ee154afd70|NULL    |santana de parnaiba - SP|1           |69.99    |2018-01-02     |
+|a338e253d44a1df47d96f51106cf74dc-1|1dcd65bb5dd967d7b4c6b0223cefb838|NULL    |sao paulo - SP          |1           |98.00    |2018-01-02     |
+|e366de923b3124ee9d65c685b8ea802a-1|5a848e4ab52fd5445cdc07aab1c40e48|NULL    |guarulhos - SP          |1           |122.99   |2018-01-02     |
++----------------------------------+--------------------------------+--------+------------------------+------------+---------+---------------+
+
+== Total per transaction ==
++----------------------------------+--------+
+|TransactionID                     |TotalBRL|
++----------------------------------+--------+
+|016ff85737c2072ab00a705cd8f87799-1|75.00   |
+|01988bf5b8acbc4d6ced86e4d47fcb1a-1|133.90  |
+|035c0a7b70aeddb6865a1faa3ecd1cef-1|24.99   |
+|0378193927bcea58a229c432fa102ba9-1|98.00   |
+|039fc6a7aa5527e4cf6ed3c3eca00c15-1|29.90   |
+|047d4038afddd0dbca117fce7d5019d0-1|109.97  |
+|0494b383f6155152ea987dde9647004b-1|38.80   |
+|062668b0f8fe98dbe6d23ab391e22c81-1|349.90  |
+|0767f7b9a6d2c7db242000b27ca8e063-1|9.00    |
+|08451f484ac3dba5140399d0b7e0a829-1|65.00   |
+|0846185a9dfd578106358936887eb8a5-1|180.49  |
+|0973b2846805e4eaacbdff441e3dbc8e-1|28.90   |
+|09b457f1152126535a2e7d4a3b73ff6f-1|6.30    |
+|0aac3f6d27bb6ca9544b436813cec8aa-1|129.99  |
+|0d3528428e45b7c383b746222c715332-1|68.99   |
+|0e8dad04a1195ace383f6a2392ead013-1|174.90  |
+|1086086dc8f1556f2238eb1d973e3ac7-1|127.00  |
+|10a94cfc443be920ad332f21f5285d0a-1|79.00   |
+|14b3ab242ab978f908ac651dcae21b8f-1|21.90   |
+|173cd9df6006351e8e5151ea0f400bd3-1|76.38   |
+|173cd9df6006351e8e5151ea0f400bd3-2|152.00  |
+|182be8798e939d0be032d7a197432113-1|13.99   |
+|1896be39bd2157ea3a1aefc50140ceb7-1|169.90  |
+|19c2ba00be4e129ae7890ad07836befb-1|166.99  |
+|1a2caf1a67ce957cd73c3b9b36ce3664-1|24.41   |
+|1bbd44a5496d9d2e6a0278e5bcf3c441-1|248.99  |
+|1cba415ed9929ef8517f8915b418bbf4-1|89.90   |
+|1cf9fb7308beb8ef95005967f336cefb-1|69.00   |
+|1dec400990c7e09b4d4cadbf563dc393-1|239.00  |
+|1f4e50d812a6a4f1ae815a4aa6435e51-1|72.90   |
+|1f71efbfaebd22c0da59bae196d291de-1|58.90   |
+|1fc1b67424adbd232ce0356571679bfd-1|89.00   |
+|1fd53d1caeb51ab6526e5b38f525c202-1|43.90   |
+|206f333916267029d74feda364a2e31a-1|166.99  |
+|23dbc396ba21c1bebfb9fc0185c55fe0-1|23.99   |
+|243204e250173084280239fb8ac74bef-1|139.90  |
+|25f1a44846759c52334309da493877c6-1|119.90  |
+|270c25da086ad763f34a2cd66c6aae7a-1|34.99   |
+|2a7c1794496ea317e6f88363616ad9e2-1|152.15  |
+|2af21e3d4dfd0aeb032cc78b514f5a29-1|175.99  |
+|2b4cbb171fffb2fac96f67bc9425ad55-1|55.49   |
+|2e34b63e02ca9057558368f63f08b3c6-1|19.90   |
+|2e7f2a6731020cda16dc217491d631cf-1|59.90   |
+|2ebf4831c8124ddda843647bee14397d-1|55.49   |
+|2eed78c97ace230e8dfc0f851bed1612-1|127.00  |
+|2f2f33a69a673fb2559f95de9f14538c-1|23.70   |
+|2f5388320d50c267932142291f460b04-1|108.00  |
+|30b3d49467327cdceed755f76dc8d3f1-1|33.98   |
+|333c2d7fa97da12f6523d992565cc8a7-1|49.95   |
+|35319046b2532d70a1358fb96310cc24-1|166.99  |
+|35ef29f36793696d79c36f7780a40dab-1|76.80   |
+|37dd0a597befd18b4e172e00487e4c46-1|58.67   |
+|3829f15c6412e72045f01b63e798d413-1|179.90  |
+|387304e2b5ef64131135043b69b26c69-1|83.90   |
+|38aae594eaee5a2935d397fd93ca43c9-1|54.90   |
+|38aae594eaee5a2935d397fd93ca43c9-2|29.90   |
+|38e300c6758b36eb5bb0234a3ac1fe53-1|84.95   |
+|38e300c6758b36eb5bb0234a3ac1fe53-2|173.99  |
+|3ce72b2994e828da3646bf9f0cd92ff8-1|150.00  |
+|3d31c5a5ea3e7ac09d26b11660a7e9ee-1|120.00  |
+|3f44656d9d3ebf0e6a4932454ad04ca0-1|14.60   |
+|3f5fb1125ae84a342f0e9fd0ce2c2173-1|105.90  |
+|3f5fb1125ae84a342f0e9fd0ce2c2173-2|105.90  |
+|403b97836b0c04a622354cf531062e5f-1|1299.00 |
+|42639652d54b502dbe335b7056496d2a-1|108.00  |
+|42f1ec56e012e2c2c5b269c7681ff429-1|155.00  |
+|43bc3119f6a029c0b7293bf06ac67f38-1|25.90   |
+|44f3d1f080f4d91df2ed14744c6e8184-1|249.90  |
+|461206d002bda8c6925c7b3f27ed29c1-1|809.00  |
+|46ed7de79e3d33078ef83b3d1a75c182-1|34.99   |
+|484f924a6135837d4195a42442905b8d-1|29.00   |
+|499e067351812a60f3f5019575ec71d2-1|99.99   |
+|49aa82d12066e455617693a42d2b8bb2-1|15.90   |
+|4b16b807a377f833778fc8b96f6d9ac4-1|199.98  |
+|4e99d33f688f3a9af1feb6d2f50d7509-1|279.80  |
+|4f1b077b2c2a03f0dc9a48447e27742a-1|27.93   |
+|4f80c4f6e510fb8a22b31c912541de1a-1|89.00   |
+|512669f049d27cb8c95c83eb6e268bfa-1|117.30  |
+|52cba627ccdd9b94ac5a9be42d31b58a-1|139.00  |
+|531521cd6e189fcaae16fc2c99d4fa2b-1|39.90   |
+|563404de47cdc6763e7eced487016b66-1|12.50   |
+|57296b29ab9533184d540f468810b8a3-1|64.90   |
+|57a32b48976d15effc1117f106592956-1|109.90  |
+|57e84fe39881c28f3079d56d038459e3-1|40.00   |
+|591083bc42b589c7052118aa83118e76-1|24.95   |
+|591083bc42b589c7052118aa83118e76-2|59.00   |
+|5b1ac5be77fb87f6f96cc73e47887575-1|139.00  |
+|5be2bde9982c297012273b2fc574b2a8-1|49.99   |
+|5dc415d2a18c5bf06c2525fae14fb537-1|129.99  |
+|5dcfdc2d68c1f6c738bbb12bedf7a6cc-1|29.99   |
+|5e9539c329818fcbcf5579c92a58501d-1|50.00   |
+|5fab73b31e4fd43344a3f2fa650807ce-1|89.00   |
+|613664f2d7289e4a0898d9bfeb426db0-1|29.99   |
+|616d980107c4a1d6b7cbc85cd40890e8-1|24.90   |
+|63b70949bbcc27f05bdf0c0da367cab7-1|219.94  |
+|64618afe1b90ef2416d9c80631a15e42-1|199.00  |
+|64fd58a06f0a4797024c9593a181f67f-1|58.99   |
+|670c84e9a6fd7e747802d559696aa1e5-1|19.90   |
+|680c07899bf40cd24cbf3e97b9bd7052-1|274.95  |
+|69302450678de30da931f0e8fd5a436e-1|150.00  |
+|6a9ed89907267cac71cbbf67931313a2-1|59.00   |
+|6bdd4fc201b1c41b2d0daf3c5a4282ae-1|230.00  |
+|6be0c2a796120ceb227fea7dd3fc191e-1|115.90  |
+|6ca01767c49571ed5701f01124f6540b-1|35.99   |
+|6ef2a7cbf8c6fb24f0acb656c756a44a-1|119.90  |
+|70a186c8d58272cd86453ce487362fc2-1|19.90   |
+|73b8060641cefc66b17b6c97f5901a96-1|45.60   |
+|758ad4ad8206be158e3d67c55c82e9d5-1|138.00  |
+|771a363b396b10de7dd9984f3204a7a5-1|29.90   |
+|78037c5f4d9f1f7bab0207f22c4e92f1-1|235.80  |
+|7ae08d7647a19235b8c81f7769a1714a-1|45.00   |
+|7b07cef881924b566432e1343e5dba8a-1|24.52   |
+|7b07cef881924b566432e1343e5dba8a-2|25.73   |
+|7e1143a7f790cb46901efe6d2c3401b3-1|19.49   |
+|7ed0da14ccd5f19cd8f1461de5371f95-1|139.90  |
+|7efedf2c0bfaa6cae462a2d447584503-1|248.00  |
+|80622ac34e41723343e7dad62702672e-1|239.00  |
+|850a46317b5a1b4eeb14f915fda637c1-1|79.90   |
+|853644e9a3512bf69d2461210f82b1ee-1|119.80  |
+|853f6531ac67b7e58f3f8104ef85bd66-1|57.50   |
+|86aa6c78e87b42b8e66d9d6a368bc846-1|17.98   |
+|893e42bf7cf97596e55c45e7788451e4-1|50.90   |
+|89be631fd4bcaeb41bbc2f969b37aecf-1|1358.24 |
+|8a0ab628dfb76b8bd7688ac87d051391-1|24.90   |
+|8a0ab628dfb76b8bd7688ac87d051391-2|99.90   |
+|8a1971d2df1c5e6101ab0285700c7ebd-1|22.99   |
+|8de6e40b8573fbdbb0f6e31af3b8006f-1|66.50   |
+|8e2f6e8aa36fa3770c9f33a7129e81a7-1|39.99   |
+|8fff80a42ccaa46b2bc93da8a375e4db-1|160.00  |
+|903db3e1980ea3e0fc2138852af7d3ca-1|12.25   |
+|9089ae7edd24a60e79f8bd277e3c654d-1|19.90   |
+|96c36d3faf307d34e6087d144458450f-1|19.90   |
+|981c757205df6c89af28906c96860c18-1|18.90   |
+|98432d028db538f876f9236a038d7c02-1|69.90   |
+|98f4a4ea778444e3e6b88c06eb8e47ff-1|24.99   |
+|992738bb51e7ba624763bd8060189c5e-1|408.99  |
+|9e6dbf2535201b87c18bdf90bf117204-1|79.90   |
+|9f6afd2b6bb5e6ba9d5d9fc54c3c579e-1|49.00   |
+|a245a32d07762c385b4620fd16bab160-1|45.00   |
+|a245a32d07762c385b4620fd16bab160-2|19.49   |
+|a294c654ef8ddfa4587ab732ff8aa101-1|19.90   |
+|a3157fa833670799cf5d82abf9188905-1|79.90   |
+|a34caabc66a97d7d5228c0c98789ea62-1|819.89  |
+|a39dde177899dc1b42c696690b2d7166-1|39.00   |
+|a462f2866f3b997fbc2fdb5fb62a9ed5-1|78.00   |
+|a5094cc262d3a6c524bd2614b0cd6207-1|79.00   |
+|a844f41afb956df11c5b6940656a3682-1|599.00  |
+|ad387b2b2e337348802ec4cd93bbadb0-1|13.70   |
+|ae8a31461eb719be6507a81916beb77d-1|19.90   |
+|ae8a31461eb719be6507a81916beb77d-2|18.99   |
+|aee18d60fc803049a82d81af5f2a75ab-1|20.30   |
+|aee18d60fc803049a82d81af5f2a75ab-2|27.30   |
+|afc7d4ca1aa5030cdb685010ed145c70-1|178.00  |
+|b0ef2f9c3884fd4731fcbe926fcc3daf-1|100.00  |
+|b27f6a3ed9bfe29879c912b10bcf081b-1|79.00   |
+|b29d96922098efb8c23532318576dffc-1|179.90  |
+|b6f543c68b695c88dd2d1e0f5c7528e9-1|49.00   |
+|b7baf4f0b6c65476ea5e4bf388710a09-1|774.90  |
+|b94f8c4cf21758ae29b895f3edc412d6-1|20.30   |
+|bbc78f387d75afb81df8da1498337e8e-1|124.99  |
+|bc2875d103c239620c7d56924ce991df-1|86.30   |
+|bcc4d7b9422f45610ec4008b5012e842-1|89.00   |
+|bdf3a71389d2bde7d62c2808d6034403-1|93.50   |
+|bf0f1a792476855668552e27ec7d263f-1|12.25   |
+|c711e1b54b085d35d928d9749be0497e-1|23.99   |
+|c7896e235d6efc7e0ea52d3c5abe5cec-1|229.99  |
+|cc5bbe32adca312ddc1d24d3dcf803a2-1|65.99   |
+|ce7be36d78630d654873b810b8d354f4-1|149.90  |
+|cf5aab95566cf4551eee9dd9edbee478-1|79.00   |
+|d02bd10feab6b4f3bb9b00496ac5da1b-1|70.98   |
+|d0c5da1cf512738b0f7bef215b1e12c2-1|34.00   |
+|d61fb054800247ebeef5200e8bf9c9bd-1|54.90   |
+|d61fb054800247ebeef5200e8bf9c9bd-2|54.90   |
+|d62385e2db54ce23f101afa3bb205b3f-1|79.00   |
+|d6241dead130f310711dc2f50927f1e8-1|82.90   |
+|d6a7e3621ef1e50b038deaf06e44fe6c-1|28.90   |
+|d973de85e22fa324fc26a2c4da7884b6-1|143.80  |
+|d9e350703a718681ef3cc6f0d92c0c10-1|109.89  |
+|da19f73a444dea9507b737d32d8eef61-1|499.00  |
+|dcd7ba3b58ccb67686e71ad6439ee17a-1|199.00  |
+|dd3d73f70b77e2a07f64360620621ca4-1|249.99  |
+|df47b525725f21bfdf51aea66fdb4e83-1|64.90   |
+|e1898701036fd8cad076b8ed42caf78c-1|109.90  |
+|e3fdb4acd9e17c8b90cb9632990ee786-1|422.00  |
+|e40ab8f901bb919f04246d31ab76970c-1|59.90   |
+|e40ab8f901bb919f04246d31ab76970c-2|79.00   |
+|e5a8f99e473fa6880bc2672805460e4c-1|25.00   |
+|e6dbbd3eadd03d333cd36b4f5a951f17-1|29.90   |
+|e99f1890d51b721509ed9db47fb0bca8-1|75.00   |
+|e9da851726e9f0353b030a99d5e62a10-1|53.99   |
+|e9f573bc6f9490a5bbdcc3855de7d47a-1|107.90  |
+|ea4b3348c9c09725a44c9a44a0fad89f-1|64.90   |
+|eb4e51562354587d8ccd4285d45c644a-1|69.90   |
+|efb26ebfb1e2ef4c7cc691d05bae1e2e-1|120.00  |
+|f0b3358d0acb067d9c09d3fb376a5e0d-1|45.95   |
+|f0b3358d0acb067d9c09d3fb376a5e0d-2|39.99   |
+|f20d2065cf43144b10631f85002fe6ca-1|64.99   |
+|fb7f2bd158ff5c98d1c6f296100b89ee-1|29.90   |
+|fc566691ba1c7e356bdaa1d5785779df-1|16.60   |
+|fd02009200e89316d5b945b9e795ad7a-1|29.90   |
+|fe540b103b9d1731fb8941c5ed067ccf-1|149.80  |
+|ffe63ac8de50ca1b8d8aba30d6bff4fb-1|35.99   |
++----------------------------------+--------+
+
+== Category revenue: DataFrame and RDD comparison ==
+Category          DataFrame (BRL)         RDD (BRL)
+health_beauty            2,316.60          2,316.60
+bed_bath_table           2,309.15          2,309.15
+sports_leisure           1,943.95          1,943.95
+computers_accessories          1,932.92          1,932.92
+stationery               1,918.62          1,918.62
+baby                     1,812.70          1,812.70
+construction_tools_construction          1,377.00          1,377.00
+cool_stuff               1,174.84          1,174.84
+furniture_decor          1,011.89          1,011.89
+auto                       956.48            956.48
+computers                  599.00            599.00
+perfumery                  539.88            539.88
+garden_tools               536.80            536.80
+electronics                503.28            503.28
+watches_gifts              485.15            485.15
+housewares                 479.83            479.83
+luggage_accessories            461.88            461.88
+air_conditioning            448.90            448.90
+fixed_telephony            408.99            408.99
+consoles_games             353.99            353.99
+musical_instruments            330.90            330.90
+books_technical            274.95            274.95
+telephony                  235.25            235.25
+toys                       225.73            225.73
+small_appliances            199.80            199.80
+drinks                     194.96            194.96
+fashion_bags_accessories            187.60            187.60
+furniture_living_room            109.97            109.97
+industry_commerce_and_business             79.90             79.90
+pet_shop                    65.99             65.99
+food_drink                  53.97             53.97
+books_general_interest             34.00             34.00
+market_place                27.93             27.93
+costruction_tools_garden             16.60             16.60
+Both APIs returned the same category totals.
+== Top 5 products by units ==
++--------------------------------+---------+
+|ProductName                     |UnitsSold|
++--------------------------------+---------+
+|06edb72f1e0c64b14c5b79353f7abea3|2        |
+|154e7e31ebfa092203795c972e5804a6|2        |
+|1a0971a6f39f04118207a7308d451e9d|2        |
+|211293b50935ced8d4370f552c482d74|2        |
+|420db7fc556a05b1cdf665a103f9ce6b|2        |
++--------------------------------+---------+
+
+== Location-wise revenue ==
++--------------------------+-------+
+|StoreLocation             |Revenue|
++--------------------------+-------+
+|sao paulo - SP            |7095.21|
+|sarandi - PR              |1358.24|
+|mogi das cruzes - SP      |1299.00|
+|campo limpo paulista - SP |1100.00|
+|ibitinga - SP             |1028.58|
+|curitiba - PR             |653.69 |
+|lauro de freitas - BA     |599.00 |
+|guarulhos - SP            |535.08 |
+|santo andre - SP          |524.86 |
+|cascavel - PR             |499.00 |
+|praia grande - SP         |495.45 |
+|rio de janeiro - RJ       |465.90 |
+|piracicaba - SP           |454.40 |
+|serrana - SP              |408.99 |
+|belo horizonte - MG       |401.09 |
+|sao goncalo - RJ          |355.70 |
+|sorocaba - SP             |327.94 |
+|sao jose dos campos - SP  |264.89 |
+|osasco - SP               |254.00 |
+|sao leopoldo - RS         |248.00 |
+|maringa - PR              |247.20 |
+|jacarei - SP              |241.00 |
+|araraquara - SP           |230.00 |
+|cajamar - SP              |219.80 |
+|pradopolis - SP           |199.98 |
+|betim - MG                |189.89 |
+|mirandopolis - SP         |179.90 |
+|portao - RS               |178.00 |
+|aparecida de goiania - GO |175.99 |
+|tupa - SP                 |174.90 |
+|atibaia - SP              |169.80 |
+|itatiba - SP              |152.98 |
+|sumare - SP               |152.15 |
+|braganca paulista - SP    |150.00 |
+|catanduva - SP            |150.00 |
+|borda da mata - MG        |142.80 |
+|porto alegre - RS         |139.90 |
+|ilicinea - MG             |139.00 |
+|itauna - MG               |133.90 |
+|penapolis - SP            |129.80 |
+|poa - SP                  |119.80 |
+|tres coracoes - MG        |115.90 |
+|s jose do rio preto - SP  |109.97 |
+|serra - ES                |109.80 |
+|presidente epitacio - SP  |93.50  |
+|florianopolis - SC        |89.00  |
+|presidente prudente - SP  |86.30  |
+|pedreira - SP             |83.98  |
+|sao roque - SP            |79.90  |
+|vicente de carvalho - SP  |70.98  |
+|santana de parnaiba - SP  |68.99  |
+|limeira - SP              |67.90  |
+|santa barbara d'oeste - SP|65.99  |
+|uberlandia - MG           |64.90  |
+|sao bernardo do campo - SP|59.00  |
+|jundiai - SP              |58.90  |
+|bebedouro - SP            |57.50  |
+|ribeirao pires - SP       |53.97  |
+|nova iguacu - RJ          |50.25  |
+|natal - RN                |34.00  |
+|boituva - SP              |29.90  |
+|sao ludgero - SC          |29.90  |
+|sete lagoas - MG          |29.90  |
+|jaragua do sul - SC       |25.00  |
+|itajai - SP               |24.95  |
+|caruaru - PE              |24.41  |
+|assis - SP                |16.60  |
+|paulinia - SP             |15.90  |
+|valinhos - SP             |6.30   |
++--------------------------+-------+
+
+== Transactions above INR 10,000 ==
++----------------------------------+---------------------+--------+--------+
+|TransactionID                     |StoreLocation        |TotalBRL|TotalINR|
++----------------------------------+---------------------+--------+--------+
+|89be631fd4bcaeb41bbc2f969b37aecf-1|sarandi - PR         |1358.24 |26336.82|
+|403b97836b0c04a622354cf531062e5f-1|mogi das cruzes - SP |1299.00 |25188.13|
+|a34caabc66a97d7d5228c0c98789ea62-1|sao paulo - SP       |819.89  |15898.00|
+|461206d002bda8c6925c7b3f27ed29c1-1|sao paulo - SP       |809.00  |15686.83|
+|b7baf4f0b6c65476ea5e4bf388710a09-1|sao paulo - SP       |774.90  |15025.62|
+|a844f41afb956df11c5b6940656a3682-1|lauro de freitas - BA|599.00  |11614.85|
++----------------------------------+---------------------+--------+--------+
+
+== Execution plan (lazy evaluation / Catalyst) ==
+The query is defined. explain() displays its plans, and show() executes it.
+== Parsed Logical Plan ==
+'Aggregate ['Category], ['Category, sum('TotalAmount) AS Revenue#470]
++- Filter (StoreLocation#20 = sao paulo - SP)
+   +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#31, UnitPrice#40, TransactionDate#48, (cast(QuantitySold#31 as decimal(10,0)) * UnitPrice#40) AS TotalAmount#225]
+      +- Filter NOT (((((((((QuantitySold#31 <= 0) OR (UnitPrice#40 <= cast(cast(0 as decimal(1,0)) as decimal(12,2)))) OR (isnull(TransactionID#17) OR (trim(cast(TransactionID#17 as string), None) = ))) OR (isnull(ProductName#18) OR (trim(cast(ProductName#18 as string), None) = ))) OR (isnull(Category#19) OR (trim(cast(Category#19 as string), None) = ))) OR (isnull(StoreLocation#20) OR (trim(cast(StoreLocation#20 as string), None) = ))) OR (isnull(QuantitySold#31) OR (trim(cast(QuantitySold#31 as string), None) = ))) OR (isnull(UnitPrice#40) OR (trim(cast(UnitPrice#40 as string), None) = ))) OR (isnull(TransactionDate#48) OR (trim(cast(TransactionDate#48 as string), None) = )))
+         +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#31, UnitPrice#40, try_cast(TransactionDate#23 as date) AS TransactionDate#48]
+            +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#31, try_cast(UnitPrice#22 as decimal(12,2)) AS UnitPrice#40, TransactionDate#23]
+               +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, try_cast(QuantitySold#21 as int) AS QuantitySold#31, UnitPrice#22, TransactionDate#23]
+                  +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+
+== Analyzed Logical Plan ==
+Category: string, Revenue: decimal(33,2)
+Aggregate [Category#19], [Category#19, sum(TotalAmount#225) AS Revenue#470]
++- Filter (StoreLocation#20 = sao paulo - SP)
+   +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#31, UnitPrice#40, TransactionDate#48, (cast(QuantitySold#31 as decimal(10,0)) * UnitPrice#40) AS TotalAmount#225]
+      +- Filter NOT (((((((((QuantitySold#31 <= 0) OR (UnitPrice#40 <= cast(cast(0 as decimal(1,0)) as decimal(12,2)))) OR (isnull(TransactionID#17) OR (trim(cast(TransactionID#17 as string), None) = ))) OR (isnull(ProductName#18) OR (trim(cast(ProductName#18 as string), None) = ))) OR (isnull(Category#19) OR (trim(cast(Category#19 as string), None) = ))) OR (isnull(StoreLocation#20) OR (trim(cast(StoreLocation#20 as string), None) = ))) OR (isnull(QuantitySold#31) OR (trim(cast(QuantitySold#31 as string), None) = ))) OR (isnull(UnitPrice#40) OR (trim(cast(UnitPrice#40 as string), None) = ))) OR (isnull(TransactionDate#48) OR (trim(cast(TransactionDate#48 as string), None) = )))
+         +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#31, UnitPrice#40, try_cast(TransactionDate#23 as date) AS TransactionDate#48]
+            +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#31, try_cast(UnitPrice#22 as decimal(12,2)) AS UnitPrice#40, TransactionDate#23]
+               +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, try_cast(QuantitySold#21 as int) AS QuantitySold#31, UnitPrice#22, TransactionDate#23]
+                  +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+
+== Optimized Logical Plan ==
+Aggregate [Category#19], [Category#19, sum(TotalAmount#225) AS Revenue#470]
++- Project [Category#19, (cast(try_cast(QuantitySold#21 as int) as decimal(10,0)) * try_cast(UnitPrice#22 as decimal(12,2))) AS TotalAmount#225]
+   +- Filter (((isnotnull(QuantitySold#21) AND isnotnull(UnitPrice#22)) AND isnotnull(TransactionDate#23)) AND ((((((((((try_cast(QuantitySold#21 as int) > 0) AND (try_cast(UnitPrice#22 as decimal(12,2)) > 0.00)) AND (isnotnull(TransactionID#17) AND NOT (trim(TransactionID#17, None) = ))) AND (isnotnull(ProductName#18) AND NOT (trim(ProductName#18, None) = ))) AND (isnotnull(Category#19) AND NOT (trim(Category#19, None) = ))) AND isnotnull(StoreLocation#20)) AND (isnotnull(try_cast(QuantitySold#21 as int)) AND NOT (trim(cast(try_cast(QuantitySold#21 as int) as string), None) = ))) AND (isnotnull(try_cast(UnitPrice#22 as decimal(12,2))) AND NOT (trim(cast(try_cast(UnitPrice#22 as decimal(12,2)) as string), None) = ))) AND (isnotnull(try_cast(TransactionDate#23 as date)) AND NOT (trim(cast(try_cast(TransactionDate#23 as date) as string), None) = ))) AND (StoreLocation#20 = sao paulo - SP)))
+      +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[Category#19], functions=[sum(TotalAmount#225)], output=[Category#19, Revenue#470])
+   +- Exchange hashpartitioning(Category#19, 4), ENSURE_REQUIREMENTS, [plan_id=428]
+      +- HashAggregate(keys=[Category#19], functions=[partial_sum(TotalAmount#225)], output=[Category#19, sum#475, isEmpty#476])
+         +- Project [Category#19, (cast(try_cast(QuantitySold#21 as int) as decimal(10,0)) * try_cast(UnitPrice#22 as decimal(12,2))) AS TotalAmount#225]
+            +- Filter ((((((((((((((((((isnotnull(QuantitySold#21) AND isnotnull(UnitPrice#22)) AND isnotnull(TransactionDate#23)) AND (try_cast(QuantitySold#21 as int) > 0)) AND (try_cast(UnitPrice#22 as decimal(12,2)) > 0.00)) AND isnotnull(TransactionID#17)) AND NOT (trim(TransactionID#17, None) = )) AND isnotnull(ProductName#18)) AND NOT (trim(ProductName#18, None) = )) AND isnotnull(Category#19)) AND NOT (trim(Category#19, None) = )) AND isnotnull(StoreLocation#20)) AND isnotnull(try_cast(QuantitySold#21 as int))) AND NOT (trim(cast(try_cast(QuantitySold#21 as int) as string), None) = )) AND isnotnull(try_cast(UnitPrice#22 as decimal(12,2)))) AND NOT (trim(cast(try_cast(UnitPrice#22 as decimal(12,2)) as string), None) = )) AND isnotnull(try_cast(TransactionDate#23 as date))) AND NOT (trim(cast(try_cast(TransactionDate#23 as date) as string), None) = )) AND (StoreLocation#20 = sao paulo - SP))
+               +- FileScan csv [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] Batched: false, DataFilters: [isnotnull(QuantitySold#21), isnotnull(UnitPrice#22), isnotnull(TransactionDate#23), (try_cast(Qu..., Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/spark-assignments/assignment2_dataframes/sales.csv], PartitionFilters: [], PushedFilters: [IsNotNull(QuantitySold), IsNotNull(UnitPrice), IsNotNull(TransactionDate), IsNotNull(Transaction..., ReadSchema: struct<TransactionID:string,ProductName:string,Category:string,StoreLocation:string,QuantitySold:...
+
++------------------------+-------+
+|Category                |Revenue|
++------------------------+-------+
+|stationery              |437.70 |
+|luggage_accessories     |248.99 |
+|market_place            |27.93  |
+|health_beauty           |1198.63|
+|housewares              |45.00  |
+|baby                    |774.90 |
+|telephony               |113.95 |
+|perfumery               |13.99  |
+|watches_gifts           |117.00 |
+|books_technical         |274.95 |
+|bed_bath_table          |266.57 |
+|small_appliances        |199.80 |
+|fashion_bags_accessories|69.90  |
+|furniture_decor         |856.59 |
+|electronics             |230.08 |
+|cool_stuff              |730.96 |
+|musical_instruments     |271.90 |
+|sports_leisure          |881.39 |
+|consoles_games          |99.99  |
+|air_conditioning        |199.00 |
+|computers_accessories   |35.99  |
++------------------------+-------+
+
+Spark UI at http://checkhost.local:4041. Press Enter to exit.
